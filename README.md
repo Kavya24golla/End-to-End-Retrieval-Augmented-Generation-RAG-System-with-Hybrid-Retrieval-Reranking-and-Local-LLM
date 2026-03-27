@@ -1,10 +1,13 @@
 # Retrieval Augmented Generation (RAG) System with Hybrid Retrieval, Reranking and Local LLM
-# RAG System with Hybrid Retrieval and Local LLM
 
-Tech Stack: Python, FAISS, Sentence Transformers, BM25, Cross Encoder, Ollama, Streamlit
+## RAG System with Hybrid Retrieval and Local LLM
 
-This project implements an end-to-end Retrieval Augmented Generation pipeline
-with hybrid retrieval, reranking, evaluation metrics and local LLM inference.
+**Tech Stack:** Python, FAISS, Sentence Transformers, BM25, Cross Encoder, Ollama, Streamlit
+
+This project implements an end-to-end Retrieval Augmented Generation pipeline with hybrid retrieval, reranking, evaluation metrics and local LLM inference.
+
+---
+
 ## Project Overview
 
 This project implements an end-to-end Retrieval Augmented Generation (RAG) system that answers user queries from a document collection using hybrid retrieval, cross-encoder reranking, and a local Large Language Model. The system retrieves relevant document chunks, reranks them based on semantic relevance, and generates grounded answers with citations.
@@ -15,23 +18,25 @@ The objective of this project is to reduce hallucinations in LLM responses by gr
 
 ## System Architecture
 
+```
 User Query
-↓
+    ↓
 Hybrid Retriever (BM25 + Semantic Search)
-↓
+    ↓
 Top Retrieved Documents
-↓
+    ↓
 Cross Encoder Reranker
-↓
+    ↓
 Top Ranked Documents
-↓
+    ↓
 Context Construction
-↓
+    ↓
 Local LLM (Ollama – Phi3)
-↓
+    ↓
 Answer Generation with Citations
-↓
+    ↓
 Streamlit Web Interface
+```
 
 ---
 
@@ -95,19 +100,19 @@ rag/
 
 ### 1. Install Dependencies
 
-```
+```bash
 pip install -r requirements.txt
 ```
 
 ### 2. Start Ollama (Local LLM)
 
-```
+```bash
 ollama serve
 ```
 
 ### 3. Run Streamlit App
 
-```
+```bash
 streamlit run streamlit_app/app.py
 ```
 
