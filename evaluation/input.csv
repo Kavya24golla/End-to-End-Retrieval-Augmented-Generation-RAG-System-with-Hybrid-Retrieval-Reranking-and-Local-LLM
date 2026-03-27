@@ -1,0 +1,40 @@
+question,ground_truth
+What is Edge AI?,Edge AI refers to running machine learning models directly on edge devices instead of cloud servers.
+Why is Edge AI important?,Edge AI reduces latency improves privacy and enables real time processing.
+What are the main limitations of Edge AI?,Edge devices are limited by compute power memory and energy.
+How does quantum computing help Edge AI?,Quantum computing accelerates optimization and machine learning tasks.
+What is a qubit?,A qubit is a quantum bit that can exist in superposition of 0 and 1.
+What is quantum superposition?,Quantum superposition allows qubits to exist in multiple states simultaneously.
+What is quantum entanglement?,Quantum entanglement links the states of two qubits.
+What are quantum gates?,Quantum gates are operations that manipulate qubit states.
+What is decoherence?,Decoherence is the loss of quantum information due to environmental interaction.
+What are NISQ devices?,NISQ devices are noisy intermediate scale quantum computers.
+What is Grovers algorithm?,Grovers algorithm is a quantum search algorithm with quadratic speedup.
+What is the HHL algorithm?,The HHL algorithm solves linear systems using quantum computing.
+What are Variational Quantum Circuits?,Variational Quantum Circuits are hybrid quantum classical circuits used for optimization and machine learning.
+What is VQE?,VQE is a hybrid quantum classical optimization algorithm.
+What is QAOA?,QAOA is used to solve combinatorial optimization problems.
+How is quantum annealing used?,Quantum annealing is used for solving optimization problems.
+What is hybrid quantum classical computing?,Hybrid computing combines quantum and classical systems to perform tasks together.
+What is QUBO optimization?,QUBO is a quadratic unconstrained binary optimization problem.
+What are quantum kernels?,Quantum kernels are used in quantum machine learning for similarity computation.
+What is federated learning?,Federated learning is distributed machine learning without sharing raw data.
+What is Quantum Federated Learning?,Quantum Federated Learning combines quantum computing with federated learning.
+How does quantum computing improve security?,Quantum computing improves security using quantum cryptography.
+What is Quantum Key Distribution?,QKD is a secure communication method using quantum states.
+What is the BB84 protocol?,BB84 is a quantum key distribution protocol.
+What is Post Quantum Cryptography?,Post quantum cryptography is encryption secure against quantum computers.
+Why is PQC important for Edge AI?,Edge devices need quantum resistant security.
+What are hybrid edge architectures?,Hybrid edge architectures combine classical edge and quantum computing systems.
+What are quantum optimization applications in edge computing?,Quantum optimization is used for resource allocation scheduling and optimization.
+What are hardware limitations of quantum computing?,Quantum hardware limitations include noise decoherence and cooling requirements.
+What is shot complexity?,Shot complexity refers to repeated circuit executions in quantum computing.
+What is time to solution?,Time to solution includes total runtime including latency and execution.
+What are integration challenges of quantum edge AI?,Integration challenges include hardware limitations and software compatibility.
+What are data encoding challenges in quantum ML?,Data encoding into quantum states is computationally expensive.
+What are future research directions in quantum edge AI?,Future research includes quantum native edge AI and hardware miniaturization.
+What is quantum native edge AI?,Quantum native edge AI refers to algorithms designed specifically for quantum edge systems.
+Why is quantum hardware miniaturization important?,Quantum hardware miniaturization is needed for edge deployment.
+What are quantum aware operating systems?,Quantum aware OS manage quantum classical resources.
+What is the role of quantum computing in edge intelligence?,Quantum computing accelerates optimization learning and security tasks in edge intelligence.
+What are the benefits of quantum edge AI?,Benefits include faster optimization improved security and efficient resource management.

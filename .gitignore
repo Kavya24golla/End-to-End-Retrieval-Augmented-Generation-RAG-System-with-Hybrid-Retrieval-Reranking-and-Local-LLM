@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/
+
+# FAISS index
+*.index
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Data files
+data/*
+!data/.gitkeep
